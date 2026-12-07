@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\User\\Desktop\\2 code_stuff\\0 personal\\C#_code\\rimworld\\VanillaOutpostsExpandedBetterGUI\\Source\\VOEBetterPawnUI\\VOEBetterPawnUI.csproj": {}
+    "C:\\Users\\User\\Desktop\\2 code_stuff\\0 personal\\C#_code\\rimworld\\mods\\created_by_me\\VanillaOutpostsExpandedBetterGUI\\Source\\VOEBetterPawnUI\\VOEBetterPawnUI.csproj": {}
   },
   "projects": {
-    "C:\\Users\\User\\Desktop\\2 code_stuff\\0 personal\\C#_code\\rimworld\\VanillaOutpostsExpandedBetterGUI\\Source\\VOEBetterPawnUI\\VOEBetterPawnUI.csproj": {
+    "C:\\Users\\User\\Desktop\\2 code_stuff\\0 personal\\C#_code\\rimworld\\mods\\created_by_me\\VanillaOutpostsExpandedBetterGUI\\Source\\VOEBetterPawnUI\\VOEBetterPawnUI.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\User\\Desktop\\2 code_stuff\\0 personal\\C#_code\\rimworld\\VanillaOutpostsExpandedBetterGUI\\Source\\VOEBetterPawnUI\\VOEBetterPawnUI.csproj",
+        "projectUniqueName": "C:\\Users\\User\\Desktop\\2 code_stuff\\0 personal\\C#_code\\rimworld\\mods\\created_by_me\\VanillaOutpostsExpandedBetterGUI\\Source\\VOEBetterPawnUI\\VOEBetterPawnUI.csproj",
         "projectName": "VOEBetterPawnUI",
-        "projectPath": "C:\\Users\\User\\Desktop\\2 code_stuff\\0 personal\\C#_code\\rimworld\\VanillaOutpostsExpandedBetterGUI\\Source\\VOEBetterPawnUI\\VOEBetterPawnUI.csproj",
+        "projectPath": "C:\\Users\\User\\Desktop\\2 code_stuff\\0 personal\\C#_code\\rimworld\\mods\\created_by_me\\VanillaOutpostsExpandedBetterGUI\\Source\\VOEBetterPawnUI\\VOEBetterPawnUI.csproj",
         "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\User\\Desktop\\2 code_stuff\\0 personal\\C#_code\\rimworld\\VanillaOutpostsExpandedBetterGUI\\Source\\VOEBetterPawnUI\\obj\\",
+        "outputPath": "C:\\Users\\User\\Desktop\\2 code_stuff\\0 personal\\C#_code\\rimworld\\mods\\created_by_me\\VanillaOutpostsExpandedBetterGUI\\Source\\VOEBetterPawnUI\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config"
