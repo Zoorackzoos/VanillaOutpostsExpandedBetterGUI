@@ -25,6 +25,21 @@ namespace VOEBetterPawnUI
         private const           float   BtnPadding = 20f;
         private const           float   TopPad     = 30f;
 
+        // "Select all" button, top-right corner (sits inside the TopPad strip above the list)
+        private static readonly Vector2 SelectAllSize = new Vector2(140f, 26f);
+
+        /// <summary>Top-right "Select all" button. Sets every row to its maximum transferable amount.</summary>
+        private static void DrawSelectAllButton(Rect fullRect, List<TransferableOneWay> transferables)
+        {
+            Rect r = new Rect(fullRect.width - SelectAllSize.x, 0f, SelectAllSize.x, SelectAllSize.y);
+            if (!Widgets.ButtonText(r, "Select all"))
+                return;
+
+            SoundDefOf.Tick_High.PlayOneShotOnCamera();
+            foreach (var transferable in transferables)
+                transferable.AdjustTo(transferable.GetMaximumToTransfer());
+        }
+
         // ── Dialog_TakeItems ─────────────────────────────────────────────────
 
         [HarmonyPatch(typeof(Dialog_TakeItems), nameof(Dialog_TakeItems.DoWindowContents))]
@@ -54,6 +69,7 @@ namespace VOEBetterPawnUI
 
             // Draw list first (behind buttons)
             ___itemsTransfer.OnGUI(listRect);
+            DrawSelectAllButton(fullRect, ___transferables);
 
             // Draw buttons on top
             if (Widgets.ButtonText(takeR, "Outposts.Take".Translate()))
@@ -124,6 +140,7 @@ namespace VOEBetterPawnUI
                 fullRect.height - TopPad - BtnH - BtnPadding);
 
             ___itemsTransfer.OnGUI(listRect);
+            DrawSelectAllButton(fullRect, ___transferables);
 
             if (Widgets.ButtonText(giveR, "Outposts.Give".Translate()))
             {
